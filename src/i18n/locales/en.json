@@ -77,5 +77,45 @@
   },
   "footer": {
     "year": "© {{year}} Florian Salinas"
+  },
+  "journal": {
+    "stamp": "OPEN TO WORK",
+    "stamp_short": "OPEN",
+    "closer": "SIGNED FROM PERPIGNAN",
+    "status": {
+      "online": "AVAILABLE",
+      "coord": "N 42°41′",
+      "role": "FULL-STACK ENGINEER",
+      "scroll": "SCROLL WITH CURIOSITY"
+    },
+    "hero": {
+      "title": "Intro",
+      "italic": "A short exposition of the author as a software engineer.",
+      "p1": "I'm Florian Salinas — a full-stack software engineer based in Perpignan, France. Five years in, I build and scale SaaS platforms end-to-end and modernize the legacy stacks nobody wants to touch.",
+      "p2": "This page is a working document: who I am, what I ship, and where you can reach me. Scroll on.",
+      "cv": "Serious Resume"
+    },
+    "work": {
+      "title": "Work",
+      "italic": "Things I've shipped. Fewer than my CV makes it look.",
+      "entry": "Entry {{n, number}}"
+    },
+    "stack": {
+      "title": "Stack",
+      "italic": "Tools of the trade — used in anger, not just in tutorials."
+    },
+    "who": {
+      "title": "Who",
+      "italic": "A portrait of the author, grown up.",
+      "caption": "A portrait of the author, still working on it."
+    },
+    "career": {
+      "title": "Career",
+      "italic": "The chronological record, briefly annotated."
+    },
+    "contact": {
+      "title": "Contact",
+      "italic": "The most efficient way to reach me is still email."
+    }
   }
 }

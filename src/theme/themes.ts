@@ -2,6 +2,7 @@ import type { ComponentType } from 'react'
 import type { OrbPalette } from '@/components/morph-orb'
 import { CyberpunkLayout } from '@/themes/cyberpunk/Layout'
 import { BentoLayout } from '@/themes/bento/Layout'
+import { JournalLayout } from '@/themes/journal/Layout'
 
 export type ThemeId = 'cyberpunk' | 'bento' | 'journal' | 'aquarelle'
 
@@ -35,7 +36,7 @@ export const THEMES: Theme[] = [
     id: 'journal',
     label: 'Journal',
     orb: { base: '#1a1a1a', mid: '#8b7355', rim: '#f5e6d3', flash: '#fffaf0' },
-    Layout: CyberpunkLayout, // TODO: replace with JournalLayout
+    Layout: JournalLayout,
   },
   {
     id: 'aquarelle',

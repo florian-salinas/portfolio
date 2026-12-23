@@ -77,5 +77,45 @@
   },
   "footer": {
     "year": "© {{year}} Florian Salinas"
+  },
+  "journal": {
+    "stamp": "DISPONIBLE",
+    "stamp_short": "DISPO",
+    "closer": "SIGNÉ DE PERPIGNAN",
+    "status": {
+      "online": "DISPONIBLE",
+      "coord": "N 42°41′",
+      "role": "INGÉNIEUR FULL-STACK",
+      "scroll": "DÉFILER AVEC CURIOSITÉ"
+    },
+    "hero": {
+      "title": "Intro",
+      "italic": "Une brève présentation de l'auteur en tant qu'ingénieur logiciel.",
+      "p1": "Je suis Florian Salinas — ingénieur logiciel full-stack basé à Perpignan. Cinq ans de métier, à concevoir et scaler des plateformes SaaS de bout en bout et à moderniser les stacks legacy que personne n'ose toucher.",
+      "p2": "Cette page est un document de travail : qui je suis, ce que je livre, et comment me contacter. Bonne lecture.",
+      "cv": "CV"
+    },
+    "work": {
+      "title": "Projets",
+      "italic": "Ce que j'ai livré. Moins que ce que mon CV laisse croire.",
+      "entry": "Entrée {{n, number}}"
+    },
+    "stack": {
+      "title": "Stack",
+      "italic": "Les outils du métier — éprouvés en production, pas dans des tutos."
+    },
+    "who": {
+      "title": "Qui",
+      "italic": "Un portrait de l'auteur, en version adulte.",
+      "caption": "Un portrait de l'auteur, en travaux."
+    },
+    "career": {
+      "title": "Parcours",
+      "italic": "Le registre chronologique, brièvement annoté."
+    },
+    "contact": {
+      "title": "Contact",
+      "italic": "Le moyen le plus efficace reste encore l'email."
+    }
   }
 }

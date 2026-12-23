@@ -1,27 +1,18 @@
 import {
-  createContext,
   useCallback,
   useEffect,
   useMemo,
   useState,
   type ReactNode,
 } from 'react'
+import { ThemeContext, type ThemeContextValue } from './ThemeContext'
 import {
   STORAGE_KEY,
   THEMES,
   isThemeId,
   pickRandomTheme,
-  type Theme,
   type ThemeId,
 } from './themes'
-
-type ThemeContextValue = {
-  theme: Theme
-  themeId: ThemeId
-  setThemeId: (id: ThemeId) => void
-}
-
-export const ThemeContext = createContext<ThemeContextValue | null>(null)
 
 /**
  * Reads the active theme the first time the provider mounts.

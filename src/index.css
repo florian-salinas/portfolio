@@ -1,10 +1,11 @@
 /* Font imports — must precede @import "tailwindcss". Covers all themes. */
-@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&display=swap');
 
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "./themes/cyberpunk/cyberpunk.css";
 @import "./themes/bento/bento.css";
+@import "./themes/journal/journal.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -49,6 +50,13 @@
     --color-bt-cream: var(--bt-cream);
     --color-bt-ink: var(--bt-ink);
     --color-bt-muted: var(--bt-muted);
+
+    --color-jl-paper: var(--jl-paper);
+    --color-jl-ink: var(--jl-ink);
+    --color-jl-ash: var(--jl-ash);
+    --color-jl-rule: var(--jl-rule);
+    --color-jl-muted: var(--jl-muted);
+    --color-jl-accent: var(--jl-accent);
 
     --radius-sm: calc(var(--radius) * 0.6);
     --radius-md: calc(var(--radius) * 0.8);
