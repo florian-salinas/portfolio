@@ -3,7 +3,7 @@
 
 ## florian-portfolio
 
-Single-page personal portfolio for Florian Salinas. Vite + React 19 + TypeScript, Tailwind v4 (`@tailwindcss/vite`), shadcn/ui (base-nova preset), Motion (ex-Framer Motion), i18next for EN/FR. Static site, no backend. Planning artifacts live in `_bmad-output/`. BMad modules: Core Tools, Method, Toolsmith.
+Single-page personal portfolio for Florian Salinas. Vite + React 19 + TypeScript, Tailwind v4 (`@tailwindcss/vite`), shadcn/ui (base-nova preset), Motion (ex-Framer Motion), i18next for EN/FR. Static site, no backend. Deployed on Vercel at <https://floriansalinas.com/> from `main`. Planning artifacts live in `_bmad-output/`. BMad modules: Core Tools, Method, Toolsmith.
 
 ## Policy
 
