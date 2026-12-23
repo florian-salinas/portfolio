@@ -4,7 +4,7 @@ import { ArrowRight } from 'lucide-react'
 import { profile } from '@/data/profile'
 import { SectionHeader } from '../effects/SectionHeader'
 import { HireStamp } from '../effects/HireStamp'
-import { KnightHelm } from '../effects/MedievalArt'
+import { Knight } from '../effects/MedievalArt'
 
 export function JournalHero() {
   const { t } = useTranslation()
@@ -55,7 +55,7 @@ export function JournalHero() {
         </motion.div>
 
         <div className="md:col-span-2 flex justify-end items-start relative min-h-[18rem]">
-          <KnightHelm className="size-40 md:size-52 jl-art opacity-80" />
+          <Knight className="w-44 md:w-56 jl-art opacity-85" />
           <div className="absolute bottom-2 right-2 md:bottom-0 md:right-0">
             <HireStamp size={120} />
           </div>

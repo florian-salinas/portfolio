@@ -97,25 +97,6 @@ html[data-theme="journal"] ::selection {
     font-weight: 500;
 }
 
-/* Dithered portrait — turns a photo into a 1-bit halftone effect. */
-.jl-dither {
-    filter: grayscale(1) contrast(1.35) brightness(1.02);
-    position: relative;
-    isolation: isolate;
-}
-.jl-dither::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background-image:
-        radial-gradient(oklch(0.14 0.01 60) 0.9px, transparent 0.9px),
-        radial-gradient(oklch(0.14 0.01 60 / 0.5) 0.5px, transparent 0.5px);
-    background-size: 3px 3px, 2px 2px;
-    background-position: 0 0, 1px 1px;
-    mix-blend-mode: screen;
-    pointer-events: none;
-}
-
 /* Vintage frame around portrait */
 .jl-portrait-frame {
     position: relative;

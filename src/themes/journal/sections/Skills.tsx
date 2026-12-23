@@ -16,7 +16,7 @@ export function JournalSkills() {
       />
 
       <div className="absolute top-8 right-8 hidden md:block">
-        <CrossedSwords className="size-20 jl-art opacity-70" />
+        <CrossedSwords className="w-28 jl-art opacity-80" />
       </div>
 
       <div className="flex flex-col gap-8 max-w-4xl">

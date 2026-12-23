@@ -18,7 +18,7 @@ export function JournalExperience() {
       />
 
       <div className="absolute top-8 right-8 hidden md:block">
-        <Castle className="w-28 jl-art opacity-70" />
+        <Castle className="w-40 jl-art opacity-80" />
       </div>
 
       <ol className="flex flex-col gap-8 relative">

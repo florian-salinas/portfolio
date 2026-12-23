@@ -3,6 +3,7 @@ import { motion } from 'motion/react'
 import { profile } from '@/data/profile'
 import { useLocale } from '@/lib/useLocale'
 import { SectionHeader } from '../effects/SectionHeader'
+import { DitherImage } from '../effects/DitherImage'
 
 export function JournalAbout() {
   const { t } = useTranslation()
@@ -25,10 +26,13 @@ export function JournalAbout() {
           className="md:col-span-2"
         >
           <div className="jl-portrait-frame max-w-xs">
-            <div className="jl-dither aspect-[3/4] overflow-hidden rounded">
-              <img
+            <div className="aspect-[3/4] overflow-hidden rounded bg-jl-paper">
+              <DitherImage
                 src={profile.photo}
                 alt={profile.name}
+                width={480}
+                threshold={128}
+                contrast={1.4}
                 className="size-full object-cover"
               />
             </div>

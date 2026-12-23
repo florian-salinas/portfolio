@@ -29,7 +29,7 @@ export function JournalProjects() {
           >
             <div className="md:col-span-1">
               {i === 0 ? (
-                <Dragon className="size-24 jl-art opacity-80" />
+                <Dragon className="w-36 jl-art opacity-85" />
               ) : (
                 <div className="jl-serif text-7xl font-bold text-jl-ink opacity-60 leading-none">
                   †

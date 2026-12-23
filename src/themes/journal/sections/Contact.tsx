@@ -20,7 +20,7 @@ export function JournalContact() {
       />
 
       <div className="absolute top-8 right-8 hidden md:block">
-        <Axe className="h-24 jl-art opacity-70" />
+        <Axe className="h-32 jl-art opacity-80" />
       </div>
 
       <div className="grid gap-8 md:grid-cols-5">
