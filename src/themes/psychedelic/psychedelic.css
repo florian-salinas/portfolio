@@ -1,0 +1,223 @@
+/* Psychedelic theme — scoped under html[data-theme="psychedelic"]
+   Retro cartoon / 70s poster / bubble lettering on teal sky. */
+
+html[data-theme="psychedelic"] {
+    --ps-teal: oklch(0.72 0.1 190);        /* sky teal */
+    --ps-teal-deep: oklch(0.52 0.12 200);  /* ocean wave teal */
+    --ps-cream: oklch(0.96 0.03 90);       /* card cream */
+    --ps-coral: oklch(0.72 0.19 45);       /* sun / CTA */
+    --ps-pink: oklch(0.72 0.22 350);       /* hot pink accent */
+    --ps-purple: oklch(0.45 0.21 290);     /* deep purple waves */
+    --ps-yellow: oklch(0.88 0.17 95);      /* yellow daisies / butterfly */
+    --ps-green: oklch(0.72 0.16 145);      /* leaf / palm */
+    --ps-ink: oklch(0.14 0.015 240);       /* thick outlines, text */
+
+    /* shadcn vars */
+    --background: var(--ps-teal);
+    --foreground: var(--ps-ink);
+    --card: var(--ps-cream);
+    --card-foreground: var(--ps-ink);
+    --popover: var(--ps-cream);
+    --popover-foreground: var(--ps-ink);
+    --primary: var(--ps-ink);
+    --primary-foreground: var(--ps-cream);
+    --secondary: var(--ps-cream);
+    --secondary-foreground: var(--ps-ink);
+    --muted: var(--ps-cream);
+    --muted-foreground: oklch(0.42 0.015 240);
+    --accent: var(--ps-coral);
+    --accent-foreground: var(--ps-ink);
+    --destructive: var(--ps-pink);
+    --border: var(--ps-ink);
+    --input: var(--ps-cream);
+    --ring: var(--ps-ink);
+    --radius: 999px;
+
+    --font-sans-active: 'Fredoka', ui-sans-serif, system-ui, sans-serif;
+    --font-mono-active: 'JetBrains Mono', ui-monospace, monospace;
+    --font-bubble: 'Bungee', 'Fredoka', ui-sans-serif, sans-serif;
+}
+
+html[data-theme="psychedelic"] body {
+    font-family: var(--font-sans-active);
+    font-weight: 500;
+    letter-spacing: -0.005em;
+    background-color: var(--ps-teal);
+    color: var(--ps-ink);
+}
+html[data-theme="psychedelic"] ::selection {
+    background: var(--ps-coral);
+    color: var(--ps-ink);
+}
+
+/* ---------- Utilities ---------- */
+
+/* Bubble display headline */
+.ps-bubble {
+    font-family: var(--font-bubble);
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    line-height: 0.92;
+    color: var(--ps-cream);
+    -webkit-text-stroke: 3px var(--ps-ink);
+    paint-order: stroke fill;
+    text-shadow:
+        4px 4px 0 var(--ps-pink),
+        5px 5px 0 var(--ps-ink);
+}
+.ps-bubble-coral {
+    color: var(--ps-coral);
+    text-shadow:
+        4px 4px 0 var(--ps-purple),
+        5px 5px 0 var(--ps-ink);
+}
+.ps-bubble-yellow {
+    color: var(--ps-yellow);
+    text-shadow:
+        4px 4px 0 var(--ps-coral),
+        5px 5px 0 var(--ps-ink);
+}
+
+/* Pill button — thick outline Shop Chocolate style */
+.ps-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.4rem;
+    border-radius: 999px;
+    border: 3px solid var(--ps-ink);
+    background: var(--ps-cream);
+    color: var(--ps-ink);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    box-shadow: 4px 4px 0 var(--ps-ink);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+.ps-pill:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0 var(--ps-ink);
+    background: var(--ps-yellow);
+}
+.ps-pill-coral { background: var(--ps-coral); color: var(--ps-cream); }
+.ps-pill-pink { background: var(--ps-pink); color: var(--ps-cream); }
+.ps-pill-purple { background: var(--ps-purple); color: var(--ps-cream); }
+
+/* Scene card — chunky outlined block with offset shadow */
+.ps-card {
+    position: relative;
+    background: var(--ps-cream);
+    border: 3px solid var(--ps-ink);
+    border-radius: 2.5rem;
+    padding: clamp(1.5rem, 2.5vw, 2.5rem);
+    box-shadow: 8px 8px 0 var(--ps-ink);
+    overflow: hidden;
+}
+
+/* Chip tag with outline */
+.ps-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    border: 2px solid var(--ps-ink);
+    background: var(--ps-cream);
+    color: var(--ps-ink);
+    font-weight: 500;
+    font-size: 0.8rem;
+}
+
+/* ---------- Animations ---------- */
+
+/* Butterfly flight — sweeping figure-8ish path across the sky */
+@keyframes ps-fly {
+    0%   { transform: translate(0, 0) rotate(0deg); }
+    15%  { transform: translate(28vw, -4vh) rotate(-8deg); }
+    30%  { transform: translate(55vw, 6vh) rotate(6deg); }
+    45%  { transform: translate(72vw, -2vh) rotate(-4deg); }
+    60%  { transform: translate(52vw, 10vh) rotate(8deg); }
+    75%  { transform: translate(25vw, 3vh) rotate(-6deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+}
+.ps-fly { animation: ps-fly 32s ease-in-out infinite; }
+
+@keyframes ps-flap {
+    0%, 100% { transform: scaleX(1); }
+    50%      { transform: scaleX(0.72); }
+}
+.ps-flap { animation: ps-flap 0.42s ease-in-out infinite; transform-origin: center; }
+
+/* Cloud drift — slow horizontal pan */
+@keyframes ps-drift-l {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-15vw); }
+}
+@keyframes ps-drift-r {
+    from { transform: translateX(0); }
+    to   { transform: translateX(15vw); }
+}
+.ps-drift-l { animation: ps-drift-l 28s linear infinite alternate; }
+.ps-drift-r { animation: ps-drift-r 34s linear infinite alternate; }
+
+/* Flower bob — subtle vertical bob + tilt */
+@keyframes ps-bob {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50%      { transform: translateY(-6px) rotate(4deg); }
+}
+.ps-bob { animation: ps-bob 4s ease-in-out infinite; }
+
+/* Wave undulation — animate SVG path with transform */
+@keyframes ps-wave {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-80px); }
+}
+.ps-wave { animation: ps-wave 6s linear infinite; }
+
+@keyframes ps-wave-slow {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-80px); }
+}
+.ps-wave-slow { animation: ps-wave-slow 11s linear infinite; }
+
+/* Sun spin (independent of scroll — scroll-tied spin is done in JS) */
+@keyframes ps-spin-slow {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+.ps-spin-slow { animation: ps-spin-slow 24s linear infinite; }
+
+@keyframes ps-spin-rev {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(-360deg); }
+}
+.ps-spin-rev { animation: ps-spin-rev 32s linear infinite; }
+
+/* Tentacle wiggle */
+@keyframes ps-wiggle {
+    0%, 100% { transform: rotate(-4deg); }
+    50%      { transform: rotate(6deg); }
+}
+.ps-wiggle { animation: ps-wiggle 5s ease-in-out infinite; transform-origin: bottom center; }
+
+/* Mushroom pulse — slight scale breathing */
+@keyframes ps-pulse-s {
+    0%, 100% { transform: scale(1); }
+    50%      { transform: scale(1.04); }
+}
+.ps-pulse-s { animation: ps-pulse-s 3s ease-in-out infinite; }
+
+/* Background color pulse for whole-section accents */
+@keyframes ps-glow {
+    0%, 100% { opacity: 0.6; }
+    50%      { opacity: 1; }
+}
+.ps-glow { animation: ps-glow 4s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+    .ps-fly, .ps-flap, .ps-drift-l, .ps-drift-r, .ps-bob,
+    .ps-wave, .ps-wave-slow, .ps-spin-slow, .ps-spin-rev,
+    .ps-wiggle, .ps-pulse-s, .ps-glow {
+        animation: none;
+    }
+}

@@ -78,6 +78,14 @@
   "footer": {
     "year": "© {{year}} Florian Salinas"
   },
+  "psychedelic": {
+    "hero": {
+      "eyebrow": "Welcome to the groove",
+      "tagline": "Full-stack engineer. Ships SaaS. Rides waves.",
+      "cta_work": "See the work",
+      "cta_contact": "Say hi"
+    }
+  },
   "journal": {
     "stamp": "OPEN TO WORK",
     "stamp_short": "OPEN",

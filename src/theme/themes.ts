@@ -3,8 +3,9 @@ import type { OrbPalette } from '@/components/morph-orb'
 import { CyberpunkLayout } from '@/themes/cyberpunk/Layout'
 import { BentoLayout } from '@/themes/bento/Layout'
 import { JournalLayout } from '@/themes/journal/Layout'
+import { PsychedelicLayout } from '@/themes/psychedelic/Layout'
 
-export type ThemeId = 'cyberpunk' | 'bento' | 'journal' | 'aquarelle'
+export type ThemeId = 'cyberpunk' | 'bento' | 'journal' | 'psychedelic'
 
 export type Theme = {
   id: ThemeId
@@ -13,12 +14,6 @@ export type Theme = {
   Layout: ComponentType
 }
 
-/**
- * The cycle order the morph button walks through.
- * journal + aquarelle are placeholders — they render CyberpunkLayout until
- * their own layouts are designed. Each still has its own orb palette so the
- * transition animation shows a distinct colour swap.
- */
 export const THEMES: Theme[] = [
   {
     id: 'cyberpunk',
@@ -39,10 +34,10 @@ export const THEMES: Theme[] = [
     Layout: JournalLayout,
   },
   {
-    id: 'aquarelle',
-    label: 'Aquarelle',
-    orb: { base: '#5b7eb8', mid: '#e8a1a3', rim: '#f0e5c9', flash: '#f5f0e8' },
-    Layout: CyberpunkLayout, // TODO: replace with AquarelleLayout
+    id: 'psychedelic',
+    label: 'Psychedelic',
+    orb: { base: '#f36b3e', mid: '#4fb8ad', rim: '#e04f87', flash: '#ffe9ad' },
+    Layout: PsychedelicLayout,
   },
 ]
 

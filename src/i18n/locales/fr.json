@@ -78,6 +78,14 @@
   "footer": {
     "year": "© {{year}} Florian Salinas"
   },
+  "psychedelic": {
+    "hero": {
+      "eyebrow": "Bienvenue dans le groove",
+      "tagline": "Ingénieur full-stack. Livre du SaaS. Surfe les vagues.",
+      "cta_work": "Voir les projets",
+      "cta_contact": "Dire bonjour"
+    }
+  },
   "journal": {
     "stamp": "DISPONIBLE",
     "stamp_short": "DISPO",
