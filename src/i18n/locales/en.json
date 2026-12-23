@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "about": "ABOUT",
+    "experience": "EXPERIENCE",
+    "skills": "SKILLS",
+    "projects": "PROJECTS",
+    "contact": "CONTACT",
+    "open_menu": "Open menu",
+    "close_menu": "Close menu",
+    "language": "Language"
+  },
+  "hero": {
+    "tag": "SYSTEM:ONLINE",
+    "role": "FULL-STACK ENGINEER",
+    "tagline": "Building and scaling robust SaaS platforms. Modernizing legacy stacks. Shipping production-grade software.",
+    "cta_projects": "VIEW PROJECTS",
+    "cta_contact": "CONTACT",
+    "boot": {
+      "l1": "> boot.sequence init",
+      "l2": "> loading profile://florian_salinas",
+      "l3": "> net_status: online",
+      "l4": "> ready."
+    }
+  },
+  "about": {
+    "tag": "IDENTITY",
+    "title": "ABOUT",
+    "bio_p1": "Versatile Full-Stack Software Engineer with 5+ years of corporate experience specializing in building and scaling robust SaaS platforms.",
+    "bio_p2": "Adept at driving end-to-end product development, modernizing legacy architectures, and translating complex business requirements into high-performance web solutions.",
+    "location_label": "LOCATION",
+    "languages_label": "LANGUAGES",
+    "languages": {
+      "french": "French — Native",
+      "english": "English — C1",
+      "spanish": "Spanish — Basic"
+    }
+  },
+  "experience": {
+    "tag": "TIMELINE",
+    "title": "EXPERIENCE"
+  },
+  "skills": {
+    "tag": "ARSENAL",
+    "title": "SKILLS",
+    "groups": {
+      "frontend": "FRONTEND",
+      "backend": "BACKEND & APIS",
+      "database": "DATABASE & ORM",
+      "testing": "TESTING & QUALITY",
+      "devops": "DEVOPS, CLOUD & TOOLING"
+    }
+  },
+  "projects": {
+    "tag": "SHOWCASE",
+    "title": "PROJECTS",
+    "wip": "WIP",
+    "visit": "VISIT",
+    "stack": "STACK"
+  },
+  "contact": {
+    "tag": "TRANSMISSION",
+    "title": "CONTACT",
+    "intro": "Open to freelance work and full-time roles. Reach out through any channel below.",
+    "email": "EMAIL",
+    "linkedin": "LINKEDIN",
+    "github": "GITHUB",
+    "location": "BASED IN"
+  },
+  "footer": {
+    "year": "© {{year}} Florian Salinas"
+  }
+}

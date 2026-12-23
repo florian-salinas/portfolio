@@ -1,0 +1,72 @@
+{
+  "nav": {
+    "about": "À PROPOS",
+    "experience": "EXPÉRIENCE",
+    "skills": "COMPÉTENCES",
+    "projects": "PROJETS",
+    "contact": "CONTACT",
+    "open_menu": "Ouvrir le menu",
+    "close_menu": "Fermer le menu",
+    "language": "Langue"
+  },
+  "hero": {
+    "tag": "SYSTEM:ONLINE",
+    "role": "INGÉNIEUR FULL-STACK",
+    "tagline": "Je conçois et scale des plateformes SaaS robustes. Je modernise les stacks legacy. Je livre du logiciel en production.",
+    "cta_projects": "VOIR LES PROJETS",
+    "cta_contact": "CONTACT",
+    "boot": {
+      "l1": "> boot.sequence init",
+      "l2": "> loading profile://florian_salinas",
+      "l3": "> net_status: online",
+      "l4": "> ready."
+    }
+  },
+  "about": {
+    "tag": "IDENTITÉ",
+    "title": "À PROPOS",
+    "bio_p1": "Ingénieur Logiciel Full-Stack polyvalent avec 5+ ans d'expérience en entreprise, spécialisé dans la conception et le passage à l'échelle de plateformes SaaS robustes.",
+    "bio_p2": "À l'aise avec le développement produit de bout en bout, la modernisation d'architectures legacy, et la traduction d'exigences métier complexes en solutions web haute performance.",
+    "location_label": "LOCALISATION",
+    "languages_label": "LANGUES",
+    "languages": {
+      "french": "Français — Natif",
+      "english": "Anglais — C1",
+      "spanish": "Espagnol — Notions"
+    }
+  },
+  "experience": {
+    "tag": "TIMELINE",
+    "title": "EXPÉRIENCE"
+  },
+  "skills": {
+    "tag": "ARSENAL",
+    "title": "COMPÉTENCES",
+    "groups": {
+      "frontend": "FRONTEND",
+      "backend": "BACKEND & APIS",
+      "database": "BASE DE DONNÉES & ORM",
+      "testing": "TESTS & QUALITÉ",
+      "devops": "DEVOPS, CLOUD & OUTILS"
+    }
+  },
+  "projects": {
+    "tag": "VITRINE",
+    "title": "PROJETS",
+    "wip": "WIP",
+    "visit": "VISITER",
+    "stack": "STACK"
+  },
+  "contact": {
+    "tag": "TRANSMISSION",
+    "title": "CONTACT",
+    "intro": "Disponible pour des missions en freelance et des postes à temps plein. Contactez-moi via l'un des canaux ci-dessous.",
+    "email": "EMAIL",
+    "linkedin": "LINKEDIN",
+    "github": "GITHUB",
+    "location": "BASÉ À"
+  },
+  "footer": {
+    "year": "© {{year}} Florian Salinas"
+  }
+}
