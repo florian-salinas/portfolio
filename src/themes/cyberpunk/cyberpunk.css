@@ -1,0 +1,191 @@
+/* Cyberpunk theme — scoped under html[data-theme="cyberpunk"] */
+
+html[data-theme="cyberpunk"] {
+    /* Night-City palette */
+    --cp-yellow: oklch(0.92 0.2 100);
+    --cp-yellow-dim: oklch(0.82 0.18 100);
+    --cp-black: oklch(0.06 0 0);
+    --cp-void: oklch(0.02 0 0);
+    --cp-cyan: oklch(0.86 0.17 200);
+    --cp-magenta: oklch(0.65 0.3 340);
+    --cp-red: oklch(0.65 0.26 25);
+    --cp-green: oklch(0.85 0.22 145);
+
+    /* shadcn vars */
+    --background: var(--cp-black);
+    --foreground: var(--cp-yellow);
+    --card: oklch(0.1 0 0);
+    --card-foreground: var(--cp-yellow);
+    --popover: var(--cp-void);
+    --popover-foreground: var(--cp-yellow);
+    --primary: var(--cp-yellow);
+    --primary-foreground: var(--cp-black);
+    --secondary: oklch(0.14 0 0);
+    --secondary-foreground: var(--cp-yellow);
+    --muted: oklch(0.14 0 0);
+    --muted-foreground: oklch(0.65 0.08 100);
+    --accent: var(--cp-yellow);
+    --accent-foreground: var(--cp-black);
+    --destructive: var(--cp-red);
+    --border: oklch(0.3 0.08 100);
+    --input: oklch(0.14 0 0);
+    --ring: var(--cp-yellow);
+    --radius: 0px;
+
+    /* typography */
+    --font-sans-active: 'Rajdhani', 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-mono-active: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+html[data-theme="cyberpunk"] body {
+    font-family: var(--font-sans-active);
+    font-variant-ligatures: none;
+    letter-spacing: 0.01em;
+}
+html[data-theme="cyberpunk"] ::selection {
+    background: var(--cp-yellow);
+    color: var(--cp-black);
+}
+
+/* ---------- Cyberpunk utilities (only emitted when the theme is active) ---------- */
+
+.cp-scanlines { position: relative; }
+.cp-scanlines::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent 0, transparent 2px,
+        rgba(0, 0, 0, 0.18) 2px, rgba(0, 0, 0, 0.18) 3px
+    );
+    mix-blend-mode: multiply;
+    z-index: 1;
+}
+
+@keyframes cp-flicker {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.96; }
+    52% { opacity: 1; }
+}
+.cp-flicker { animation: cp-flicker 4s steps(2) infinite; }
+
+.cp-frame { position: relative; padding: 1rem; }
+.cp-frame::before, .cp-frame::after {
+    content: '';
+    position: absolute;
+    width: 1.25rem;
+    height: 1.25rem;
+    border-color: var(--cp-yellow);
+    border-style: solid;
+    border-width: 0;
+}
+.cp-frame::before { top: 0; left: 0; border-top-width: 2px; border-left-width: 2px; }
+.cp-frame::after { bottom: 0; right: 0; border-bottom-width: 2px; border-right-width: 2px; }
+
+.cp-clip-corner {
+    clip-path: polygon(
+        0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%,
+        14px 100%, 0 calc(100% - 14px)
+    );
+}
+
+.cp-glitch {
+    position: relative;
+    display: inline-block;
+    color: inherit;
+}
+.cp-glitch::before, .cp-glitch::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    opacity: 0;
+    transform: translate(0, 0);
+}
+.cp-glitch::before {
+    color: var(--cp-cyan);
+    animation: cp-glitch-1 4.5s infinite steps(1);
+    clip-path: inset(0 0 55% 0);
+}
+.cp-glitch::after {
+    color: var(--cp-magenta);
+    animation: cp-glitch-2 5.1s infinite steps(1);
+    clip-path: inset(55% 0 0 0);
+}
+@keyframes cp-glitch-1 {
+    0%, 93%, 100% { opacity: 0; transform: translate(0, 0); }
+    94% { opacity: 1; transform: translate(-2px, 1px); }
+    95% { opacity: 1; transform: translate(1px, -1px); }
+    96% { opacity: 0; transform: translate(0, 0); }
+}
+@keyframes cp-glitch-2 {
+    0%, 93%, 100% { opacity: 0; transform: translate(0, 0); }
+    94% { opacity: 1; transform: translate(2px, -1px); }
+    95% { opacity: 1; transform: translate(-1px, 1px); }
+    96% { opacity: 0; transform: translate(0, 0); }
+}
+
+.cp-tag {
+    font-family: var(--font-mono-active);
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--cp-yellow);
+    opacity: 0.8;
+}
+.cp-tag::before {
+    content: '// ';
+    opacity: 0.6;
+}
+
+.cp-heading {
+    font-family: var(--font-sans-active);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    line-height: 0.95;
+}
+
+.cp-divider {
+    height: 2px;
+    background: linear-gradient(90deg,
+        var(--cp-yellow) 0%, var(--cp-yellow) 60%,
+        transparent 60.5%, transparent 65%,
+        var(--cp-yellow) 65.5%, var(--cp-yellow) 100%
+    );
+}
+
+.cp-panel-yellow {
+    background: var(--cp-yellow);
+    color: var(--cp-black);
+}
+.cp-panel-yellow .cp-tag {
+    color: var(--cp-black);
+    opacity: 0.7;
+}
+.cp-panel-yellow .cp-divider {
+    background: linear-gradient(90deg,
+        var(--cp-black) 0%, var(--cp-black) 60%,
+        transparent 60.5%, transparent 65%,
+        var(--cp-black) 65.5%, var(--cp-black) 100%
+    );
+}
+
+.cp-hazard {
+    background: repeating-linear-gradient(
+        45deg,
+        var(--cp-yellow) 0 10px,
+        var(--cp-black) 10px 20px
+    );
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cp-flicker,
+    .cp-glitch::before,
+    .cp-glitch::after { animation: none; }
+}

@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { motion } from 'motion/react'
-import { SectionHeading } from '@/components/effects/SectionHeading'
+import { SectionHeading } from '@/themes/cyberpunk/effects/SectionHeading'
 import { experience } from '@/data/experience'
 import { useLocale } from '@/lib/useLocale'
 

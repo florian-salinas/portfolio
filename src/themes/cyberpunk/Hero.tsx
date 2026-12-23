@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { motion } from 'motion/react'
 import { ArrowDown, Mail } from 'lucide-react'
-import { GlitchText } from '@/components/effects/GlitchText'
-import { HudTag } from '@/components/effects/HudTag'
+import { GlitchText } from '@/themes/cyberpunk/effects/GlitchText'
+import { HudTag } from '@/themes/cyberpunk/effects/HudTag'
 import { profile } from '@/data/profile'
 
 const BOOT_KEYS = ['l1', 'l2', 'l3', 'l4'] as const

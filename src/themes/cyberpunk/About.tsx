@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { motion } from 'motion/react'
-import { SectionHeading } from '@/components/effects/SectionHeading'
-import { LBracketFrame } from '@/components/effects/LBracketFrame'
+import { SectionHeading } from '@/themes/cyberpunk/effects/SectionHeading'
+import { LBracketFrame } from '@/themes/cyberpunk/effects/LBracketFrame'
 import { profile } from '@/data/profile'
 import { useLocale } from '@/lib/useLocale'
 

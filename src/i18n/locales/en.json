@@ -20,6 +20,11 @@
       "l2": "> loading profile://florian_salinas",
       "l3": "> net_status: online",
       "l4": "> ready."
+    },
+    "headline_bento": {
+      "l1": "I design,",
+      "l2": "I code,",
+      "l3": "I ship."
     }
   },
   "about": {
@@ -53,6 +58,8 @@
   "projects": {
     "tag": "SHOWCASE",
     "title": "PROJECTS",
+    "title_bento": "Projects",
+    "subtitle_bento": "A few shipped. One in the works.",
     "wip": "WIP",
     "visit": "VISIT",
     "stack": "STACK"
@@ -60,6 +67,8 @@
   "contact": {
     "tag": "TRANSMISSION",
     "title": "CONTACT",
+    "title_bento": "Got a project?",
+    "cta_bento": "Say hi",
     "intro": "Open to freelance work and full-time roles. Reach out through any channel below.",
     "email": "EMAIL",
     "linkedin": "LINKEDIN",

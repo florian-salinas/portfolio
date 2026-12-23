@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { motion } from 'motion/react'
 import { ExternalLink } from 'lucide-react'
-import { SectionHeading } from '@/components/effects/SectionHeading'
+import { SectionHeading } from '@/themes/cyberpunk/effects/SectionHeading'
 import { projects } from '@/data/projects'
 import { useLocale } from '@/lib/useLocale'
 

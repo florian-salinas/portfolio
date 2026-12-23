@@ -20,6 +20,11 @@
       "l2": "> loading profile://florian_salinas",
       "l3": "> net_status: online",
       "l4": "> ready."
+    },
+    "headline_bento": {
+      "l1": "Je conçois,",
+      "l2": "je code,",
+      "l3": "je déploie."
     }
   },
   "about": {
@@ -53,6 +58,8 @@
   "projects": {
     "tag": "VITRINE",
     "title": "PROJETS",
+    "title_bento": "Projets",
+    "subtitle_bento": "Quelques-uns livrés. Un en cours.",
     "wip": "WIP",
     "visit": "VISITER",
     "stack": "STACK"
@@ -60,6 +67,8 @@
   "contact": {
     "tag": "TRANSMISSION",
     "title": "CONTACT",
+    "title_bento": "Un projet ?",
+    "cta_bento": "On en parle",
     "intro": "Disponible pour des missions en freelance et des postes à temps plein. Contactez-moi via l'un des canaux ci-dessous.",
     "email": "EMAIL",
     "linkedin": "LINKEDIN",

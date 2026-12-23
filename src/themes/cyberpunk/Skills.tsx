@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { motion } from 'motion/react'
-import { HudTag } from '@/components/effects/HudTag'
-import { GlitchText } from '@/components/effects/GlitchText'
+import { HudTag } from '@/themes/cyberpunk/effects/HudTag'
+import { GlitchText } from '@/themes/cyberpunk/effects/GlitchText'
 import { skills } from '@/data/skills'
 
 export function Skills() {

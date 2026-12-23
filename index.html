@@ -45,6 +45,24 @@
     <meta name="twitter:image" content="https://floriansalinas.com/og.png" />
   </head>
   <body class="bg-background text-foreground">
+    <script>
+      // Pre-paint theme selection: pick the saved theme, else a random one.
+      // Keeps ThemeProvider's lazy init in sync with the DOM before React mounts
+      // and prevents a flash of the fallback :root palette.
+      (function () {
+        try {
+          var themes = ['cyberpunk', 'bento', 'journal', 'aquarelle'];
+          var t = localStorage.getItem('theme');
+          if (!t || themes.indexOf(t) === -1) {
+            t = themes[Math.floor(Math.random() * themes.length)];
+            localStorage.setItem('theme', t);
+          }
+          document.documentElement.dataset.theme = t;
+        } catch (e) {
+          document.documentElement.dataset.theme = 'cyberpunk';
+        }
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

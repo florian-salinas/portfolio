@@ -1,14 +1,18 @@
-/* Cyberpunk display + mono font stack — must precede tailwindcss import */
-@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&display=swap');
+/* Font imports — must precede @import "tailwindcss". Covers all themes. */
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@400;500;600;700;800;900&display=swap');
+
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "./themes/cyberpunk/cyberpunk.css";
+@import "./themes/bento/bento.css";
 
 @custom-variant dark (&:is(.dark *));
 
+/* Shared Tailwind token mapping — themes change the underlying vars. */
 @theme inline {
-    --font-sans: 'Rajdhani', 'Inter', ui-sans-serif, system-ui, sans-serif;
-    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
-    --font-heading: var(--font-sans);
+    --font-sans: var(--font-sans-active);
+    --font-mono: var(--font-mono-active);
+    --font-heading: var(--font-sans-active);
 
     --color-background: var(--background);
     --color-foreground: var(--foreground);
@@ -29,7 +33,6 @@
     --color-input: var(--input);
     --color-ring: var(--ring);
 
-    /* Cyberpunk palette tokens */
     --color-cp-yellow: var(--cp-yellow);
     --color-cp-yellow-dim: var(--cp-yellow-dim);
     --color-cp-black: var(--cp-black);
@@ -39,48 +42,30 @@
     --color-cp-red: var(--cp-red);
     --color-cp-green: var(--cp-green);
 
-    --radius-sm: 0px;
-    --radius-md: 0px;
-    --radius-lg: 0px;
-    --radius-xl: 0px;
+    --color-bt-orange: var(--bt-orange);
+    --color-bt-blue: var(--bt-blue);
+    --color-bt-pink: var(--bt-pink);
+    --color-bt-black: var(--bt-black);
+    --color-bt-cream: var(--bt-cream);
+    --color-bt-ink: var(--bt-ink);
+    --color-bt-muted: var(--bt-muted);
+
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
 }
 
+/* Fallback :root — mirrors cyberpunk so the first paint before the theme-selector
+   script runs still shows a dark UI (not a white flash). */
 :root {
-    /* Night-City palette */
-    --cp-yellow: oklch(0.92 0.2 100);          /* #fcee09-ish core */
-    --cp-yellow-dim: oklch(0.82 0.18 100);
-    --cp-black: oklch(0.06 0 0);
-    --cp-void: oklch(0.02 0 0);
-    --cp-cyan: oklch(0.86 0.17 200);
-    --cp-magenta: oklch(0.65 0.3 340);
-    --cp-red: oklch(0.65 0.26 25);
-    --cp-green: oklch(0.85 0.22 145);
-
-    --background: var(--cp-black);
-    --foreground: var(--cp-yellow);
-    --card: oklch(0.1 0 0);
-    --card-foreground: var(--cp-yellow);
-    --popover: var(--cp-void);
-    --popover-foreground: var(--cp-yellow);
-    --primary: var(--cp-yellow);
-    --primary-foreground: var(--cp-black);
-    --secondary: oklch(0.14 0 0);
-    --secondary-foreground: var(--cp-yellow);
-    --muted: oklch(0.14 0 0);
-    --muted-foreground: oklch(0.65 0.08 100);
-    --accent: var(--cp-yellow);
-    --accent-foreground: var(--cp-black);
-    --destructive: var(--cp-red);
-    --border: oklch(0.3 0.08 100);
-    --input: oklch(0.14 0 0);
-    --ring: var(--cp-yellow);
+    --background: oklch(0.06 0 0);
+    --foreground: oklch(0.92 0.2 100);
     --radius: 0px;
-}
-
-.dark {
-    /* Same as :root — site is dark-first */
-    --background: var(--cp-black);
-    --foreground: var(--cp-yellow);
+    --font-sans-active: ui-sans-serif, system-ui, sans-serif;
+    --font-mono-active: ui-monospace, monospace;
 }
 
 @layer base {
@@ -92,196 +77,5 @@
     }
     body {
         @apply bg-background text-foreground font-sans;
-        font-variant-ligatures: none;
-        letter-spacing: 0.01em;
-    }
-    ::selection {
-        background: var(--cp-yellow);
-        color: var(--cp-black);
-    }
-}
-
-/* ---------- Cyberpunk utilities ---------- */
-
-/* Scanline overlay — fixed, non-interactive, hides behind modals */
-.cp-scanlines {
-    position: relative;
-}
-.cp-scanlines::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    background: repeating-linear-gradient(
-        to bottom,
-        transparent 0,
-        transparent 2px,
-        rgba(0, 0, 0, 0.18) 2px,
-        rgba(0, 0, 0, 0.18) 3px
-    );
-    mix-blend-mode: multiply;
-    z-index: 1;
-}
-
-/* Thin noise flicker */
-@keyframes cp-flicker {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.96; }
-    52% { opacity: 1; }
-}
-.cp-flicker {
-    animation: cp-flicker 4s steps(2) infinite;
-}
-
-/* L-bracket frame — corner brackets via pseudo-elements */
-.cp-frame {
-    position: relative;
-    padding: 1rem;
-}
-.cp-frame::before,
-.cp-frame::after {
-    content: '';
-    position: absolute;
-    width: 1.25rem;
-    height: 1.25rem;
-    border-color: var(--cp-yellow);
-    border-style: solid;
-    border-width: 0;
-}
-.cp-frame::before {
-    top: 0; left: 0;
-    border-top-width: 2px;
-    border-left-width: 2px;
-}
-.cp-frame::after {
-    bottom: 0; right: 0;
-    border-bottom-width: 2px;
-    border-right-width: 2px;
-}
-
-/* Clipped corner — Cyberpunk button / card cut */
-.cp-clip-corner {
-    clip-path: polygon(
-        0 0,
-        calc(100% - 14px) 0,
-        100% 14px,
-        100% 100%,
-        14px 100%,
-        0 calc(100% - 14px)
-    );
-}
-
-/* Glitch text — invisible RGB-split ghosts that snap in for a few frames only */
-.cp-glitch {
-    position: relative;
-    display: inline-block;
-    color: inherit;
-}
-.cp-glitch::before,
-.cp-glitch::after {
-    content: attr(data-text);
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    overflow: hidden;
-    pointer-events: none;
-    opacity: 0;              /* invisible at rest — no peach wash */
-    transform: translate(0, 0);
-}
-.cp-glitch::before {
-    color: var(--cp-cyan);
-    animation: cp-glitch-1 4.5s infinite steps(1);
-    clip-path: inset(0 0 55% 0);
-}
-.cp-glitch::after {
-    color: var(--cp-magenta);
-    animation: cp-glitch-2 5.1s infinite steps(1);
-    clip-path: inset(55% 0 0 0);
-}
-@keyframes cp-glitch-1 {
-    0%, 93%, 100% { opacity: 0; transform: translate(0, 0); }
-    94% { opacity: 1; transform: translate(-2px, 1px); }
-    95% { opacity: 1; transform: translate(1px, -1px); }
-    96% { opacity: 0; transform: translate(0, 0); }
-}
-@keyframes cp-glitch-2 {
-    0%, 93%, 100% { opacity: 0; transform: translate(0, 0); }
-    94% { opacity: 1; transform: translate(2px, -1px); }
-    95% { opacity: 1; transform: translate(-1px, 1px); }
-    96% { opacity: 0; transform: translate(0, 0); }
-}
-
-/* HUD tag — monospaced "// LABEL" */
-.cp-tag {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--cp-yellow);
-    opacity: 0.8;
-}
-.cp-tag::before {
-    content: '// ';
-    opacity: 0.6;
-}
-
-/* Section heading — condensed caps with yellow stripe underline */
-.cp-heading {
-    font-family: var(--font-sans);
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    line-height: 0.95;
-}
-
-/* Yellow slash divider */
-.cp-divider {
-    height: 2px;
-    background: linear-gradient(90deg,
-        var(--cp-yellow) 0%,
-        var(--cp-yellow) 60%,
-        transparent 60.5%,
-        transparent 65%,
-        var(--cp-yellow) 65.5%,
-        var(--cp-yellow) 100%
-    );
-}
-
-/* Yellow inverted panel — flip bg/fg for a Cyberpunk 2077-style color block */
-.cp-panel-yellow {
-    background: var(--cp-yellow);
-    color: var(--cp-black);
-}
-.cp-panel-yellow .cp-tag {
-    color: var(--cp-black);
-    opacity: 0.7;
-}
-.cp-panel-yellow .cp-divider {
-    background: linear-gradient(90deg,
-        var(--cp-black) 0%,
-        var(--cp-black) 60%,
-        transparent 60.5%,
-        transparent 65%,
-        var(--cp-black) 65.5%,
-        var(--cp-black) 100%
-    );
-}
-
-/* Hazard stripes — small accent decoration */
-.cp-hazard {
-    background: repeating-linear-gradient(
-        45deg,
-        var(--cp-yellow) 0 10px,
-        var(--cp-black) 10px 20px
-    );
-}
-
-/* Respect reduced motion */
-@media (prefers-reduced-motion: reduce) {
-    .cp-flicker,
-    .cp-glitch::before,
-    .cp-glitch::after {
-        animation: none;
     }
 }

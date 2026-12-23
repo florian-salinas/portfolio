@@ -11,7 +11,7 @@ import {
 import { cn } from '@/lib/utils'
 import { LanguageSwitcher } from './LanguageSwitcher'
 
-const SECTIONS = ['about', 'experience', 'skills', 'projects', 'contact'] as const
+const SECTIONS = ['projects', 'skills', 'about', 'experience', 'contact'] as const
 
 export function Nav() {
   const { t } = useTranslation()
