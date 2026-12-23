@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0 L0 0 L0 48" fill="none" stroke="#fcee09" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="20%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="#47dfff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#47dfff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <g stroke="#fcee09" stroke-width="3" fill="none">
+    <path d="M60 60 L60 100 M60 60 L100 60"/>
+    <path d="M1140 60 L1140 100 M1140 60 L1100 60"/>
+    <path d="M60 570 L60 530 M60 570 L100 570"/>
+    <path d="M1140 570 L1140 530 M1140 570 L1100 570"/>
+  </g>
+
+  <text x="100" y="92" font-family="monospace" font-size="18" letter-spacing="4" fill="#47dfff">// SYSTEM:ONLINE</text>
+  <text x="1100" y="92" font-family="monospace" font-size="18" letter-spacing="4" fill="#ff47a3" text-anchor="end">CORE/V1 · NODE_ACTIVE</text>
+
+  <text x="100" y="300" font-family="'Rajdhani', sans-serif" font-weight="700" font-size="140" letter-spacing="6" fill="#fcee09">FLORIAN</text>
+  <text x="100" y="440" font-family="'Rajdhani', sans-serif" font-weight="700" font-size="140" letter-spacing="6" fill="#fcee09">SALINAS</text>
+
+  <rect x="100" y="470" width="80" height="3" fill="#fcee09"/>
+  <text x="200" y="483" font-family="monospace" font-size="22" letter-spacing="8" fill="#fcee09">FULL-STACK ENGINEER</text>
+
+  <text x="100" y="548" font-family="'Rajdhani', sans-serif" font-size="26" fill="#fcee09" fill-opacity="0.75">Building and scaling robust SaaS platforms.</text>
+</svg>
