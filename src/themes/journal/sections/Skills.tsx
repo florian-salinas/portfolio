@@ -37,7 +37,7 @@ export function JournalSkills() {
                 <span key={item}>
                   {item}
                   {idx < group.items.length - 1 && (
-                    <span className="mx-2 text-jl-muted">·</span>
+                    <span className="text-jl-muted">{' · '}</span>
                   )}
                 </span>
               ))}

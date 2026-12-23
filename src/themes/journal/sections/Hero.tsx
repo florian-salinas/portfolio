@@ -9,14 +9,19 @@ import { Knight } from '../effects/MedievalArt'
 export function JournalHero() {
   const { t } = useTranslation()
   return (
-    <section id="top" className="jl-card mt-6 relative overflow-hidden">
+    <section id="top" className="jl-card mt-6 relative">
+      {/* Wax-seal stamp top-right corner of the intro box */}
+      <div className="absolute top-5 right-5 md:top-7 md:right-7 z-10">
+        <HireStamp size={110} />
+      </div>
+
       <SectionHeader
         number="01"
         title={t('journal.hero.title')}
         italic={t('journal.hero.italic')}
       />
 
-      <div className="grid gap-6 md:grid-cols-5 items-start">
+      <div className="grid gap-6 md:grid-cols-5 items-center">
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
@@ -54,11 +59,8 @@ export function JournalHero() {
           </div>
         </motion.div>
 
-        <div className="md:col-span-2 flex justify-end items-start relative min-h-[18rem]">
-          <Knight className="w-44 md:w-56 jl-art opacity-85" />
-          <div className="absolute bottom-2 right-2 md:bottom-0 md:right-0">
-            <HireStamp size={120} />
-          </div>
+        <div className="md:col-span-2 flex justify-center items-center">
+          <Knight className="w-52 md:w-64 jl-art opacity-85" />
         </div>
       </div>
     </section>
