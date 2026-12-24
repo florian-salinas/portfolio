@@ -7,7 +7,9 @@
     "contact": "CONTACT",
     "open_menu": "Open menu",
     "close_menu": "Close menu",
-    "language": "Language"
+    "language": "Language",
+    "home": "Home",
+    "back_to_home": "Back to portfolio"
   },
   "hero": {
     "tag": "SYSTEM:ONLINE",
@@ -76,7 +78,89 @@
     "location": "BASED IN"
   },
   "footer": {
-    "year": "© {{year}} Florian Salinas"
+    "year": "© {{year}} Florian Salinas",
+    "legal": "Legal notice",
+    "privacy": "Privacy"
+  },
+  "legal": {
+    "title": "Legal Notice",
+    "lastUpdated": "Last updated: {{date}}",
+    "editor": {
+      "title": "Publisher",
+      "name": "Name",
+      "status": "Status",
+      "status_body": "Private individual. Non-commercial personal portfolio. No business registration (no SIRET, no VAT number).",
+      "email": "Contact",
+      "address_note": "Full postal address is not published. As a non-professional publisher under LCEN Art. 6, III, 2°, identifying details are held by the host (Vercel) and will be disclosed only on duly-reasoned judicial or administrative request."
+    },
+    "director": {
+      "title": "Director of Publication",
+      "body": "{{name}}"
+    },
+    "host": {
+      "title": "Host",
+      "name": "Name",
+      "address": "Address",
+      "website": "Website",
+      "privacy_contact": "Privacy contact"
+    },
+    "ip": {
+      "title": "Intellectual Property",
+      "body": "All content on this site — text, visuals, source code, SVG illustrations — is the property of Florian Salinas, protected by French copyright law (Code de la propriété intellectuelle), unless otherwise credited. Third-party projects shown (Massbeat, Musicae, and others) remain the property of their respective owners and are displayed with permission or under short-quotation exception. The source code of this site is available on GitHub at"
+    },
+    "law": {
+      "title": "Applicable Law",
+      "body": "This site is governed by French law. Any dispute arising from its use falls under the exclusive jurisdiction of the French courts of the publisher's domicile."
+    }
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: {{date}}",
+    "intro": "This page tells you what this site does with your data. Short version: almost nothing.",
+    "controller": {
+      "title": "Data Controller",
+      "body": "Florian Salinas, acting in a personal and non-commercial capacity. Contact: {{email}}."
+    },
+    "data": {
+      "title": "Data Collected",
+      "intro": "This site is a static portfolio. It has no contact form, no analytics, no tracking pixels, no embedded players.",
+      "email": "Email address — only if you choose to contact me via the mailto link. Your email client provides it; the site itself does not collect it.",
+      "theme": "Theme preference — a single key `theme` in your browser's localStorage, storing the selected visual theme. Strictly necessary for the site to remember your choice. No identifier.",
+      "language": "Language preference — a single key `i18nextLng` in your browser's localStorage, storing EN or FR. Strictly necessary. No identifier.",
+      "logs": "Server logs — Vercel, as the host, records standard HTTP metadata (IP, user-agent, path, timestamp) for operational, performance and security purposes."
+    },
+    "legalBasis": {
+      "title": "Legal Basis",
+      "body": "Processing is based on your consent (when you email) and the host's legitimate interest (operational logs). No profiling, no automated decisions."
+    },
+    "retention": {
+      "title": "Retention",
+      "body": "Emails sent to me are kept for up to 24 months after our last exchange, then deleted. localStorage keys persist until you clear your browser storage. Vercel log retention follows Vercel's own privacy policy."
+    },
+    "recipients": {
+      "title": "Recipients",
+      "body": "Your email reaches only me. No third parties. No sharing. No advertising. No resale."
+    },
+    "transfers": {
+      "title": "International Transfers",
+      "body": "Vercel is a US-based host. HTTP request metadata is processed in the United States. Vercel relies on the Standard Contractual Clauses (SCCs) for GDPR transfer compliance. Fonts are self-hosted on Vercel's CDN — no transfer to Google Fonts or any other third-party font service."
+    },
+    "rights": {
+      "title": "Your Rights",
+      "body": "Under GDPR you have the right to access, rectify, erase, restrict, port and object to the processing of your personal data, and to define post-mortem directives. To exercise any of these rights, email {{email}}."
+    },
+    "cnil": {
+      "title": "CNIL Complaint",
+      "body": "You may lodge a complaint with the French data protection authority — Commission Nationale de l'Informatique et des Libertés (CNIL): https://www.cnil.fr."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "body": "This site does not use cookies. The two localStorage keys (`theme`, `i18nextLng`) are strictly necessary — they only remember your user-chosen preferences — and are exempt from consent under French CNIL guidance and ePrivacy Directive Art. 5(3)."
+    },
+    "thirdparties": {
+      "title": "Third Parties",
+      "body": "The only third party involved in running this site is Vercel (hosting). No Google Analytics, no Plausible, no Fathom, no advertising network, no social widgets, no embedded videos, no external CDNs other than Vercel's own."
+    }
   },
   "psychedelic": {
     "hero": {

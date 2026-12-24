@@ -1,5 +1,4 @@
-/* Font imports — must precede @import "tailwindcss". Covers all themes. */
-@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Bungee&family=Fredoka:wght@400;500;600;700&display=swap');
+/* Fonts are self-hosted via @fontsource packages — see src/main.tsx. */
 
 @import "tailwindcss";
 @import "tw-animate-css";
@@ -97,4 +96,125 @@
     body {
         @apply bg-background text-foreground font-sans;
     }
+}
+
+/* Shared legal/privacy article typography — picks up theme CSS vars.
+   Each theme CSS file can override specific slots (e.g. journal wants serif). */
+@layer components {
+    .legal-article {
+        font-family: var(--font-sans-active);
+        color: var(--foreground);
+        max-width: 68ch;
+        margin-inline: auto;
+        line-height: 1.7;
+        font-size: 1rem;
+    }
+    .legal-article h1 {
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.1;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+    }
+    .legal-article h2 {
+        font-size: 1.25rem;
+        font-weight: 700;
+        margin-top: 2.25rem;
+        margin-bottom: 0.75rem;
+        letter-spacing: 0.02em;
+    }
+    .legal-article p,
+    .legal-article li,
+    .legal-article dd {
+        color: color-mix(in oklch, var(--foreground) 92%, transparent);
+    }
+    .legal-article .legal-lead {
+        font-size: 0.85rem;
+        opacity: 0.6;
+        margin-bottom: 1.5rem;
+    }
+    .legal-article .legal-intro {
+        font-size: 1.05rem;
+        font-weight: 500;
+        margin-bottom: 1.5rem;
+    }
+    .legal-article .legal-note {
+        margin-top: 1rem;
+        padding: 0.9rem 1rem;
+        border-left: 3px solid color-mix(in oklch, var(--foreground) 35%, transparent);
+        background: color-mix(in oklch, var(--foreground) 5%, transparent);
+        font-size: 0.925rem;
+    }
+    .legal-article .legal-section + .legal-section {
+        margin-top: 0.5rem;
+    }
+    .legal-article .legal-dl {
+        display: grid;
+        grid-template-columns: max-content 1fr;
+        gap: 0.4rem 1.25rem;
+        margin: 0.5rem 0;
+    }
+    .legal-article .legal-dl dt {
+        font-weight: 600;
+        opacity: 0.7;
+        font-size: 0.875rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        padding-top: 0.15rem;
+    }
+    .legal-article .legal-dl dd {
+        margin: 0;
+    }
+    .legal-article .legal-list {
+        list-style: disc;
+        padding-left: 1.25rem;
+        margin: 0.75rem 0;
+    }
+    .legal-article .legal-list li + li {
+        margin-top: 0.5rem;
+    }
+    .legal-article a {
+        color: var(--foreground);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        text-decoration-thickness: 1px;
+    }
+    .legal-article a:hover {
+        text-decoration-thickness: 2px;
+    }
+}
+
+/* Theme-specific tweaks to the legal article. */
+html[data-theme="journal"] .legal-article {
+    font-family: var(--font-serif-journal, 'Fraunces', Georgia, serif);
+}
+html[data-theme="journal"] .legal-article h1,
+html[data-theme="journal"] .legal-article h2 {
+    font-family: var(--font-serif-journal, 'Fraunces', Georgia, serif);
+    font-weight: 600;
+    font-style: italic;
+}
+html[data-theme="psychedelic"] .legal-article h1 {
+    font-family: 'Bungee', ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: 0.01em;
+}
+html[data-theme="psychedelic"] .legal-article h2 {
+    font-family: 'Bungee', ui-sans-serif, system-ui, sans-serif;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+}
+html[data-theme="cyberpunk"] .legal-article h2 {
+    font-family: var(--font-mono-active);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--cp-yellow);
+}
+html[data-theme="cyberpunk"] .legal-article h2::before {
+    content: '// ';
+    opacity: 0.5;
+}
+html[data-theme="bento"] .legal-article h2 {
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.95rem;
+    opacity: 0.8;
 }

@@ -7,7 +7,9 @@
     "contact": "CONTACT",
     "open_menu": "Ouvrir le menu",
     "close_menu": "Fermer le menu",
-    "language": "Langue"
+    "language": "Langue",
+    "home": "Accueil",
+    "back_to_home": "Retour au portfolio"
   },
   "hero": {
     "tag": "SYSTEM:ONLINE",
@@ -76,7 +78,89 @@
     "location": "BASÉ À"
   },
   "footer": {
-    "year": "© {{year}} Florian Salinas"
+    "year": "© {{year}} Florian Salinas",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité"
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "lastUpdated": "Dernière mise à jour : {{date}}",
+    "editor": {
+      "title": "Éditeur",
+      "name": "Nom",
+      "status": "Statut",
+      "status_body": "Personne physique. Portfolio personnel non commercial. Aucune immatriculation professionnelle (pas de SIRET, pas de numéro de TVA).",
+      "email": "Contact",
+      "address_note": "L'adresse postale complète n'est pas publiée. Conformément à l'article 6, III, 2° de la LCEN applicable aux éditeurs non professionnels, les éléments d'identification sont conservés par l'hébergeur (Vercel) et ne seront communiqués qu'à toute autorité judiciaire ou administrative sur réquisition dûment motivée."
+    },
+    "director": {
+      "title": "Directeur de la publication",
+      "body": "{{name}}"
+    },
+    "host": {
+      "title": "Hébergeur",
+      "name": "Nom",
+      "address": "Adresse",
+      "website": "Site",
+      "privacy_contact": "Contact vie privée"
+    },
+    "ip": {
+      "title": "Propriété intellectuelle",
+      "body": "L'ensemble des contenus de ce site — textes, visuels, code source, illustrations SVG — est la propriété de Florian Salinas, protégé par le droit d'auteur français (Code de la propriété intellectuelle), sauf mention contraire. Les projets tiers présentés (Massbeat, Musicae, et autres) restent la propriété de leurs titulaires respectifs et sont affichés avec autorisation ou dans le cadre de l'exception de courte citation. Le code source de ce site est disponible sur GitHub à l'adresse"
+    },
+    "law": {
+      "title": "Droit applicable",
+      "body": "Le présent site est régi par le droit français. Tout litige relatif à son utilisation relève de la compétence exclusive des tribunaux français du domicile de l'éditeur."
+    }
+  },
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "lastUpdated": "Dernière mise à jour : {{date}}",
+    "intro": "Cette page explique ce que ce site fait de vos données. En résumé : presque rien.",
+    "controller": {
+      "title": "Responsable du traitement",
+      "body": "Florian Salinas, agissant à titre personnel et non commercial. Contact : {{email}}."
+    },
+    "data": {
+      "title": "Données collectées",
+      "intro": "Ce site est un portfolio statique. Il n'y a pas de formulaire de contact, pas d'analytics, pas de pixels de suivi, pas de lecteur intégré.",
+      "email": "Adresse email — uniquement si vous choisissez de me contacter via le lien mailto. C'est votre client de messagerie qui la communique ; le site ne la collecte pas.",
+      "theme": "Préférence de thème — une clé unique `theme` dans le localStorage de votre navigateur, mémorisant le thème visuel sélectionné. Strictement nécessaire pour que le site se souvienne de votre choix. Aucun identifiant.",
+      "language": "Préférence de langue — une clé unique `i18nextLng` dans le localStorage, mémorisant FR ou EN. Strictement nécessaire. Aucun identifiant.",
+      "logs": "Journaux serveur — Vercel, en tant qu'hébergeur, enregistre les métadonnées HTTP standard (IP, user-agent, chemin, horodatage) à des fins opérationnelles, de performance et de sécurité."
+    },
+    "legalBasis": {
+      "title": "Base légale",
+      "body": "Le traitement repose sur votre consentement (lorsque vous m'écrivez) et sur l'intérêt légitime de l'hébergeur (journaux opérationnels). Pas de profilage, pas de décision automatisée."
+    },
+    "retention": {
+      "title": "Durée de conservation",
+      "body": "Les emails que vous m'adressez sont conservés jusqu'à 24 mois après notre dernier échange, puis supprimés. Les clés localStorage persistent jusqu'à ce que vous vidiez le stockage de votre navigateur. La conservation des logs Vercel suit sa propre politique de confidentialité."
+    },
+    "recipients": {
+      "title": "Destinataires",
+      "body": "Votre email ne parvient qu'à moi. Aucun tiers. Aucun partage. Aucune publicité. Aucune revente."
+    },
+    "transfers": {
+      "title": "Transferts hors UE",
+      "body": "Vercel est un hébergeur basé aux États-Unis. Les métadonnées des requêtes HTTP y sont traitées. Vercel s'appuie sur les Clauses Contractuelles Types (CCT) pour la conformité GDPR en matière de transfert. Les polices de caractères sont auto-hébergées sur le CDN Vercel — aucun transfert vers Google Fonts ou tout autre service tiers de typographie."
+    },
+    "rights": {
+      "title": "Vos droits",
+      "body": "Au titre du RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, de portabilité et d'opposition au traitement de vos données personnelles, ainsi que du droit de définir des directives post-mortem. Pour exercer l'un de ces droits : {{email}}."
+    },
+    "cnil": {
+      "title": "Réclamation CNIL",
+      "body": "Vous pouvez introduire une réclamation auprès de l'autorité française de protection des données — Commission Nationale de l'Informatique et des Libertés (CNIL) : https://www.cnil.fr."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "body": "Ce site n'utilise pas de cookies. Les deux clés localStorage (`theme`, `i18nextLng`) sont strictement nécessaires — elles mémorisent uniquement vos préférences utilisateur — et sont exemptées de consentement selon les recommandations de la CNIL et l'article 5(3) de la directive ePrivacy."
+    },
+    "thirdparties": {
+      "title": "Tiers",
+      "body": "Le seul tiers impliqué dans le fonctionnement de ce site est Vercel (hébergement). Pas de Google Analytics, pas de Plausible, pas de Fathom, pas de régie publicitaire, pas de widget social, pas de vidéo intégrée, pas de CDN externe autre que celui de Vercel."
+    }
   },
   "psychedelic": {
     "hero": {
